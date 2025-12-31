@@ -1,0 +1,6 @@
+dlt
+duckdb
+pandas
+requests
+python-dotenv
+streamlit
